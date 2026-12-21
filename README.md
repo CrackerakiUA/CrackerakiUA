@@ -34,7 +34,7 @@ I co-founded [IT Kamianets](https://itkamianets.com) to grow tech where I am. Mu
 ### Stack
 
 **Daily:** TypeScript, Angular, Node.js, MongoDB, Capacitor, Cordova
-**Also shipped with:** React, Vue, NestJS, PostgreSQL, Java, Kotlin, Swift, C#
+**Also shipped with:** Electron, React, Vue, NestJS, PostgreSQL, Java, Kotlin, Swift, C#
 **Exploring:** Go, Rust, Cosmos SDK, Unity, WebAssembly
 
 🇺🇦 Ukrainian · 🇬🇧 English · 🇬🇷 Greek
